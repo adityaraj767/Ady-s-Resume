@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>My Resume</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: linear-gradient(135deg, #1f1c2c, #928dab);
+            color: #333;
+        }
+
+        .container {
+            width: 80%;
+            margin: 40px auto;
+            background: white;
+            padding: 30px;
+            border-radius: 12px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+        }
+
+        h1 {
+            text-align: center;
+            margin-bottom: 5px;
+        }
+
+        p {
+            text-align: center;
+            color: #555;
+        }
+
+        img {
+            display: block;
+            margin: 20px auto;
+            border-radius: 50%;
+        }
+
+        h2 {
+            margin-top: 30px;
+            border-bottom: 2px solid #eee;
+            padding-bottom: 5px;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 10px;
+        }
+
+        table, th, td {
+            border: 1px solid #ddd;
+        }
+
+        th, td {
+            padding: 10px;
+            text-align: center;
+        }
+
+        ul, ol {
+            margin-left: 20px;
+        }
+
+        form {
+            margin-top: 20px;
+        }
+
+        input, select, textarea {
+            width: 100%;
+            padding: 10px;
+            margin-top: 5px;
+            border-radius: 6px;
+            border: 1px solid #ccc;
+        }
+
+        input[type="submit"] {
+            background: linear-gradient(to right, #00c6ff, #0072ff);
+            color: white;
+            border: none;
+            cursor: pointer;
+            margin-top: 15px;
+        }
+
+        input[type="submit"]:hover {
+            opacity: 0.9;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1>Adityaraj Yadav</h1>
+
+    <p>
+        Aspiring Backend Developer with interest in web development,
+        databases, and building scalable applications.
+    </p>
+
+    <img src="https://via.placeholder.com/150" alt="Profile Picture">
+
+    <h2>Education</h2>
+
+    <table>
+        <thead>
+            <tr>
+                <th>Year</th>
+                <th>Degree / Course</th>
+                <th>Institution</th>
+            </tr>
+        </thead>
+
+        <tbody>
+            <tr>
+                <td>2022 - 2026</td>
+                <td>Bachelor of Engineering (IT)</td>
+                <td>Maratha Mandal Engineering College</td>
+            </tr>
+
+            <tr>
+                <td>2020 - 2022</td>
+                <td>Higher Secondary (12th)</td>
+                <td>G.S.S College, Belgaum</td>
+            </tr>
+
+            <tr>
+                <td>2019 - 2020</td>
+                <td>Secondary School (10th)</td>
+                <td>Dnyan Prabodhan Mandir ICSE School</td>
+            </tr>
+        </tbody>
+    </table>
+
+    <h2>Work Experience</h2>
+
+    <ul>
+        <li>Intern - Backend Development at Senseops Pvt Ltd</li>
+        <li>Worked on SQL Database Design</li>
+        <li>Developed simple web applications using JavaScript</li>
+    </ul>
+
+    <h2>Technical Skills</h2>
+
+    <ol>
+        <li>HTML</li>
+        <li>CSS (Basic)</li>
+        <li>JavaScript</li>
+        <li>SQL</li>
+        <li>C#</li>
+    </ol>
+
+    <h2>Hire Me / Contact Me</h2>
+
+    <form>
+        <label>Full Name:</label><br>
+        <input type="text" name="fullname"><br><br>
+
+        <label>Email:</label><br>
+        <input type="email" name="email"><br><br>
+
+        <label>Reason for Contact:</label><br>
+        <select name="reason">
+            <option>Job Offer</option>
+            <option>Project Inquiry</option>
+            <option>General Networking</option>
+        </select><br><br>
+
+        <label>Message:</label><br>
+        <textarea rows="5"></textarea><br><br>
+
+        <input type="submit" value="Send Message">
+    </form>
+
+</div>
+
+</body>
+</html>
